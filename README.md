@@ -2,7 +2,7 @@
 
 Source of my portfolio site and a set of smaller projects, organized by topic. The front-end ones run live in your browser.
 
-**Portfolio: https://andreaskarapanos98.github.io/web-dev-bootcamp/**
+**Portfolio: https://andreaskarapanos98.github.io/AndreasKarapanos/**
 
 Featured project: [WishyStar](https://wishystar.com), private wishlists for friends (React, Supabase, PostgreSQL Row Level Security, Clerk). Code: [Wishly](https://github.com/andreaskarapanos98/Wishly).
 
