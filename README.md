@@ -1,15 +1,17 @@
-# Web Development Bootcamp Projects
+# Andreas Karapanos · Portfolio
 
-11 smaller projects I built while learning web development, organized by topic. The front-end ones run live in your browser:
+Source of my portfolio site and a set of smaller projects, organized by topic. The front-end ones run live in your browser.
 
-**Live site: https://andreaskarapanos98.github.io/web-dev-bootcamp/**
+**Portfolio: https://andreaskarapanos98.github.io/web-dev-bootcamp/**
+
+Featured project: [WishyStar](https://wishystar.com), private wishlists for friends (React, Supabase, PostgreSQL Row Level Security, Clerk). Code: [Wishly](https://github.com/andreaskarapanos98/Wishly).
 
 Larger projects from the same course have their own repositories: [secrets-auth-app](https://github.com/andreaskarapanos98/secrets-auth-app), [family-travel-tracker](https://github.com/andreaskarapanos98/family-travel-tracker), [blog-rest-api](https://github.com/andreaskarapanos98/blog-rest-api) and [permalist](https://github.com/andreaskarapanos98/permalist).
 
 | Folder | Projects | Practices |
 |---|---|---|
-| `css/` | Web Design Agency, TinDog | Layout with floats and flexbox, media queries, Bootstrap |
-| `javascript/` | Dicee, Simon Game | DOM, events, jQuery, game state, audio |
+| `css/` | TinDog | Responsive layout, Bootstrap |
+| `javascript/` | Simon Game | DOM, events, jQuery, game state, audio |
 | `node-express/` | QR Code Generator, Password-protected Page, Band Name Generator | Node.js modules, npm, Express routes, EJS |
 | `apis/` | Random Secrets, Jokes API | axios, consuming and building REST APIs |
 | `sql/` | Travel Tracker, World Capital Quiz | PostgreSQL with Express |
